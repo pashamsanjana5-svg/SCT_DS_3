@@ -1,0 +1,6 @@
+Metric,Value
+Accuracy,0.757
+Precision,0.627
+Recall,0.42
+F1-score,0.503
+Baseline accuracy,0.707
